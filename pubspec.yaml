@@ -1,0 +1,14 @@
+name: pa1000_set
+description: Keyboard arranger landscape - voice dari file .Set ORG24
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_soloud: ^3.1.0
+  file_picker: ^8.1.0
+  path_provider: ^2.1.0
+flutter:
+  uses-material-design: true
